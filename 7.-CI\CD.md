@@ -2,7 +2,7 @@
   
   ![image](https://user-images.githubusercontent.com/50910146/154803679-ccc64906-156c-47e9-815f-7151396656ae.png)
 
-* Codecov Coverage  
+* [Codecov Coverage](https://app.codecov.io/gh/se4ai2122-cs-uniba/Volcanic-eruption-prediction)  
  
   ![image](https://user-images.githubusercontent.com/50910146/154807213-5b01b0ec-22d5-433e-b725-ec66e7a7d7e4.png)
 
