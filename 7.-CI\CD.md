@@ -11,4 +11,11 @@ When is created a pull request to the main branch the [Lint and Test workflows](
 ![image](https://user-images.githubusercontent.com/50910146/154807100-37daa234-ba17-4f23-bc67-abd0960f2c5c.png)
 
 # CD
-On pushes, with a specific comment, on the main branch the deployement workflow is triggered. It automatically build, using [Google Cloud Build](https://cloud.google.com/build) , the backend and/or frontend Docker images, push them on [Google Container Registry](https://cloud.google.com/container-registry) and deploy them on [Google Cloud Run](https://cloud.google.com/run).
+We have chosen to deploy our system on Google Cloud Platform because it offer a 90 days free trial and 300 free credits usable with many Google Cloud products.  
+   
+On pushes with a specific comment on the main branch, the [deployement workflow](https://github.com/se4ai2122-cs-uniba/Volcanic-eruption-prediction/blob/main/.github/workflows/deployment.yml) is triggered. It automatically build, using [Google Cloud Build](https://cloud.google.com/build) , the backend and/or frontend Docker images, push them on [Google Container Registry](https://cloud.google.com/container-registry) and deploy them on [Google Cloud Run](https://cloud.google.com/run) which allow to deploy highly scalable containerized applications on a fully managed serverless platform, automatically scaling container instances from zero to N depending on traffic.
+
+A monitoring dashboard is provided for each deployed container:
+  
+![image](https://user-images.githubusercontent.com/57794060/154849570-257f0759-4323-4b35-a00d-b67a1cfe5d72.png)
+
