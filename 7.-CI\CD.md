@@ -11,4 +11,4 @@ When is created a pull request to the main branch the [Lint and Test workflows](
 ![image](https://user-images.githubusercontent.com/50910146/154807100-37daa234-ba17-4f23-bc67-abd0960f2c5c.png)
 
 # CD
-* The Backend Docker image and Frontend Docker image are automatically built, published and deployed on the Google Cloud Platform, each time a pull request is merged into the main branch.
+On pushes, with a specific comment, on the main branch the deployement workflow is triggered. It automatically build, using [Google Cloud Build](https://cloud.google.com/build) , the backend and/or frontend Docker images, push them on [Google Container Registry](https://cloud.google.com/container-registry) and deploy them on [Google Cloud Run](https://cloud.google.com/run).
